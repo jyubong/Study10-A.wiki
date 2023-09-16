@@ -1,5 +1,8 @@
 ## 👨‍🔬 실험 1
+![실험1 실행화면](https://github.com/jyubong/Study10-A/assets/126065608/41b2c750-0924-4690-b499-4ba7f184ea62)
+
 #### Registrant.swift
+
 ```swift
 import UIKit
 
@@ -54,6 +57,8 @@ class ViewController: UIViewController {
 - StoryBoard의 내부 구현의 XML 코드를 들여다 봤을 때, 뷰를 구성하는 요소들의 태그로 대부분 구현되어있고 버튼 같은 경우는 `connections`란 태그 내부에서 Controller와 소통하고 있는 구조여서 View에 가깝다 생각되어집니다.
 
 ## 👨‍🔬 실험 3
+![실험3 실행화면](https://github.com/jyubong/Study10-A/assets/126065608/6cabf467-7f4d-45be-b58a-58264e527788)
+
 #### Registrant.swift
 ```swift
 import UIKit
