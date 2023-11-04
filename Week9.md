@@ -115,5 +115,6 @@ func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
 }
 ```
 
-> 실행화면
+## 실행화면
+
 ![토요스터디](https://github.com/jyubong/Study10-A/assets/124643367/a1d77b70-3aa5-43dc-b99d-15d211013698)
