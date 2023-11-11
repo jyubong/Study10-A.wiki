@@ -160,3 +160,8 @@ convenience init(label: String,
 - GCD : 스레드 개수의 제한이 없다. / 작업 시 스레드를 무한하게 생성하여 비동기 작업 처리 -> 속도에 초점
 - Swift Concurrency : async는 제한 있음
 - 병행하여 사용할 때 GCD우선순위가 더 높다
+
+
+---
+### 참고 문서
+[야곰 강의 concurrency programming](https://yagom.net/courses/%eb%8f%99%ec%8b%9c%ec%84%b1-%ed%94%84%eb%a1%9c%ea%b7%b8%eb%9e%98%eb%b0%8d-concurrency-programming/)
